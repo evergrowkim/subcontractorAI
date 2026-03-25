@@ -1,0 +1,33 @@
+# Web Framework
+fastapi>=0.109.0,<1.0.0
+uvicorn[standard]>=0.27.0
+python-multipart>=0.0.6
+
+# Database
+sqlalchemy[asyncio]>=2.0.25
+asyncpg>=0.29.0
+alembic>=1.13.0
+
+# Validation & Settings
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+email-validator>=2.1.0
+
+# Auth
+PyJWT>=2.8.0
+bcrypt>=4.1.0
+passlib[bcrypt]>=1.7.4
+
+# HTTP Client (DoazRag integration)
+httpx>=0.27.0
+httpx-sse>=0.4.0
+
+# AI
+anthropic>=0.23.0
+
+# Utilities
+python-dotenv>=1.0.0
+loguru>=0.7.0
+
+# PDF Processing
+pdfplumber>=0.10.0
